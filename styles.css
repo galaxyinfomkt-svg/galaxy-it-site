@@ -2,14 +2,31 @@
    GALAXY IT & MARKETING — Design System
    ============================================ */
 
-/* ---------- Google Fonts ---------- */
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap');
+/* ---------- Kumbh Sans (brand font) — self-hosted for perf + offline ---------- */
+@font-face {
+  font-family: 'Kumbh Sans';
+  src: url('/fonts/KumbhSans-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Kumbh Sans';
+  src: url('/fonts/KumbhSans-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ---------- Google Fonts (fallbacks) ---------- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
 /* ---------- CSS Custom Properties ---------- */
 :root {
-  /* Brand Colors */
-  --primary-navy: #1a237e;
-  --primary-dark: #0d1b2a;
+  /* Brand Colors — official Galaxy IT visual identity (2026-08) */
+  --primary-navy: #2056CE;         /* Galaxy blue — official brand color (real HEX from logo file) */
+  --primary-dark: #0a1a3d;         /* deep navy for dark bg (harmonizes w/ Galaxy blue) */
+  --primary-blue-alt: #0857C3;     /* Pantone 2132 C — print/catalog reference */
   --secondary-green: #2e7d32;
   --secondary-dark: #1b5e20;
   --accent-gold: #ffd700;
@@ -21,15 +38,15 @@
   --border-color: rgba(255, 255, 255, 0.1);
 
   /* Gradients */
-  --gradient-navy: linear-gradient(135deg, #0d1b2a 0%, #1a237e 100%);
+  --gradient-navy: linear-gradient(135deg, #0a1a3d 0%, #2056CE 100%);
   --gradient-gold: linear-gradient(135deg, #ffd700 0%, #d4af37 100%);
   --gradient-green: linear-gradient(135deg, #2e7d32 0%, #1b5e20 100%);
-  --gradient-hero: linear-gradient(135deg, #0d1b2a 0%, #1a237e 50%, #0d1b2a 100%);
-  --gradient-overlay: linear-gradient(180deg, rgba(13, 27, 42, 0.9) 0%, rgba(26, 35, 126, 0.85) 100%);
+  --gradient-hero: linear-gradient(135deg, #0a1a3d 0%, #2056CE 50%, #0a1a3d 100%);
+  --gradient-overlay: linear-gradient(180deg, rgba(10, 26, 61, 0.9) 0%, rgba(32, 86, 206, 0.85) 100%);
 
-  /* Typography */
-  --font-heading: 'Poppins', sans-serif;
-  --font-body: 'Inter', sans-serif;
+  /* Typography — Kumbh Sans (brand) w/ Inter fallback */
+  --font-heading: 'Kumbh Sans', 'Inter', sans-serif;
+  --font-body: 'Kumbh Sans', 'Inter', sans-serif;
 
   /* Spacing */
   --section-pad: 100px;
@@ -416,9 +433,15 @@ h6 {
 }
 
 .logo-icon {
-  width: 40px;
-  height: 40px;
+  width: 42px;
+  height: 42px;
   flex-shrink: 0;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .logo-icon img {
