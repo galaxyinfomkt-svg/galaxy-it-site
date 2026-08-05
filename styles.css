@@ -23,26 +23,32 @@
 
 /* ---------- CSS Custom Properties ---------- */
 :root {
-  /* Brand Colors — official Galaxy IT visual identity (2026-08) */
+  /* Brand Colors — official Galaxy IT visual identity (2026-08)
+     Palette: Galaxy blue #2056CE, jet black, pure white.
+     No gold in the brand — the --accent-gold vars are aliased to white
+     for backward compat with existing utility classes but visually match brand. */
   --primary-navy: #2056CE;         /* Galaxy blue — official brand color (real HEX from logo file) */
-  --primary-dark: #0a1a3d;         /* deep navy for dark bg (harmonizes w/ Galaxy blue) */
+  --primary-dark: #000000;         /* jet black — brand secondary from mockups */
   --primary-blue-alt: #0857C3;     /* Pantone 2132 C — print/catalog reference */
+  --brand-blue: #2056CE;           /* explicit alias for clarity */
+  --brand-black: #000000;
+  --brand-white: #ffffff;
   --secondary-green: #2e7d32;
   --secondary-dark: #1b5e20;
-  --accent-gold: #ffd700;
-  --accent-gold-dark: #d4af37;
+  --accent-gold: #ffffff;          /* WAS #ffd700 — brand has no gold; falls back to white */
+  --accent-gold-dark: #f5f5f5;     /* WAS #d4af37 — soft off-white */
   --neutral-white: #ffffff;
   --neutral-light: #f5f5f5;
-  --text-dark: #333333;
+  --text-dark: #111111;
   --text-muted: #6b7280;
   --border-color: rgba(255, 255, 255, 0.1);
 
-  /* Gradients */
-  --gradient-navy: linear-gradient(135deg, #0a1a3d 0%, #2056CE 100%);
-  --gradient-gold: linear-gradient(135deg, #ffd700 0%, #d4af37 100%);
+  /* Gradients — brand aligned (blue + black, no gold) */
+  --gradient-navy: linear-gradient(135deg, #000000 0%, #2056CE 100%);
+  --gradient-gold: linear-gradient(135deg, #ffffff 0%, #f5f5f5 100%);   /* white-ish CTA */
   --gradient-green: linear-gradient(135deg, #2e7d32 0%, #1b5e20 100%);
-  --gradient-hero: linear-gradient(135deg, #0a1a3d 0%, #2056CE 50%, #0a1a3d 100%);
-  --gradient-overlay: linear-gradient(180deg, rgba(10, 26, 61, 0.9) 0%, rgba(32, 86, 206, 0.85) 100%);
+  --gradient-hero: linear-gradient(135deg, #000000 0%, #2056CE 50%, #000000 100%);
+  --gradient-overlay: linear-gradient(180deg, rgba(0, 0, 0, 0.9) 0%, rgba(32, 86, 206, 0.85) 100%);
 
   /* Typography — Kumbh Sans (brand) w/ Inter fallback */
   --font-heading: 'Kumbh Sans', 'Inter', sans-serif;
@@ -508,11 +514,17 @@ h6 {
 
 .nav-cta {
   padding: 10px 24px !important;
-  background: var(--gradient-gold);
-  color: var(--primary-dark) !important;
+  background: #ffffff !important;
+  color: #2056CE !important;
   border-radius: var(--radius-sm);
-  font-weight: 600 !important;
+  font-weight: 700 !important;
   white-space: nowrap;
+  transition: background 0.18s, transform 0.18s;
+}
+.nav-cta:hover {
+  background: #2056CE !important;
+  color: #ffffff !important;
+  transform: translateY(-1px);
 }
 
 .nav-cta::after {
@@ -573,7 +585,7 @@ h6 {
     height: 100vh !important;
     height: 100dvh !important;
     background: #0d1b2a !important;
-    background: linear-gradient(135deg, #0d1b2a 0%, #1a237e 100%) !important;
+    background: linear-gradient(135deg, #0d1b2a 0%, #2056CE 100%) !important;
     display: flex !important;
     flex-direction: column !important;
     align-items: center !important;
@@ -2546,7 +2558,7 @@ h6 {
 .contact-form-wrap select:focus,
 .contact-form-wrap textarea:focus {
     background: #fff !important;
-    border-color: #1a237e !important;
+    border-color: #2056CE !important;
     color: #333 !important;
 }
 .contact-form-wrap input::placeholder,
@@ -3815,7 +3827,7 @@ h6 {
     bottom: 20px;
     right: 20px;
     z-index: 9998;
-    background: linear-gradient(135deg, #1a237e, #3b4bb8);
+    background: linear-gradient(135deg, #2056CE, #4A7BE0);
     color: #fff !important;
     width: 60px;
     height: 60px;
@@ -3893,8 +3905,8 @@ h6 {
 }
 .nav-tel i { color: #ffd700 !important; margin-right: 6px; font-size: 12px; }
 .nav-tel::after { display: none !important; }
-.nav-tel:hover { background: #ffd700; color: #1a237e !important; border-color: #ffd700; }
-.nav-tel:hover i { color: #1a237e !important; }
+.nav-tel:hover { background: #ffd700; color: #2056CE !important; border-color: #ffd700; }
+.nav-tel:hover i { color: #2056CE !important; }
 /* When hamburger menu opens, show .nav-tel inside the open menu only */
 .nav-links.active .nav-tel {
     display: inline-flex !important;
@@ -3904,7 +3916,7 @@ h6 {
 
 /* Inline mid-page CTA bar (band that breaks long pages with a phone+form callout) */
 .cta-band {
-    background: linear-gradient(135deg, #1a237e, #3b4bb8);
+    background: linear-gradient(135deg, #2056CE, #4A7BE0);
     color: #fff;
     padding: 32px 24px;
     border-radius: 16px;
@@ -3919,7 +3931,7 @@ h6 {
     display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;
 }
 .cta-band-actions .btn-primary {
-    background: #ffd700; color: #1a237e; border-color: #ffd700; font-weight: 700;
+    background: #ffd700; color: #2056CE; border-color: #ffd700; font-weight: 700;
 }
 .cta-band-actions .btn-tel {
     display: inline-flex; align-items: center; gap: 8px;
@@ -3928,7 +3940,7 @@ h6 {
     border: 2px solid #ffd700; font-weight: 700; text-decoration: none;
     transition: background 0.18s, color 0.18s;
 }
-.cta-band-actions .btn-tel:hover { background: #ffd700; color: #1a237e; }
+.cta-band-actions .btn-tel:hover { background: #ffd700; color: #2056CE; }
 @media (max-width: 600px) {
     .cta-band { padding: 24px 18px; margin: 28px 12px; }
     .cta-band h3 { font-size: 18px; }
@@ -3940,7 +3952,7 @@ h6 {
 /* ======= Galaxy IT custom lead form (replaces LeadConnector iframe) ======= */
 .lead-form { display: flex; flex-direction: column; gap: 14px; max-width: 540px; }
 .lead-form .form-row { display: flex; flex-direction: column; gap: 6px; }
-.lead-form label { font-weight: 600; color: #1a237e; font-size: 14px; }
+.lead-form label { font-weight: 600; color: #2056CE; font-size: 14px; }
 .lead-form .req { color: #dc2626; }
 .lead-form input[type="text"],
 .lead-form input[type="email"],
@@ -3960,7 +3972,7 @@ h6 {
 .lead-form select:focus,
 .lead-form textarea:focus {
     outline: none;
-    border-color: #1a237e;
+    border-color: #2056CE;
     box-shadow: 0 0 0 3px rgba(26, 35, 126, 0.12);
 }
 .lead-form textarea { resize: vertical; min-height: 90px; }
