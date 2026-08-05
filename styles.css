@@ -141,6 +141,15 @@ h6 {
   padding: var(--section-pad) 0;
 }
 
+/* Mini-CTA strips (added later) need breathing room from adjacent sections */
+.section-cta-strip {
+  margin: 0 !important;
+}
+.section-cta-strip + .section,
+.section + .section-cta-strip { margin-top: 0; }
+/* Ensure sections after CTA bands don't feel jammed */
+.cta-band + section, .cta-band + .section { margin-top: 20px; }
+
 .section-light {
   background: var(--neutral-light);
 }
@@ -628,17 +637,18 @@ h6 {
   padding: 140px 0 100px;
 }
 
-/* Animated background particles */
+/* Animated background particles (brand blue only) */
 .hero::before {
   content: '';
   position: absolute;
   width: 500px;
   height: 500px;
-  background: radial-gradient(circle, rgba(255, 215, 0, 0.08) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(32, 86, 206, 0.18) 0%, transparent 70%);
   top: -100px;
   right: -100px;
   border-radius: 50%;
   animation: float 8s ease-in-out infinite;
+  pointer-events: none;
 }
 
 .hero::after {
@@ -646,11 +656,12 @@ h6 {
   position: absolute;
   width: 400px;
   height: 400px;
-  background: radial-gradient(circle, rgba(46, 125, 50, 0.08) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(74, 123, 224, 0.14) 0%, transparent 70%);
   bottom: -100px;
   left: -100px;
   border-radius: 50%;
   animation: float 10s ease-in-out infinite reverse;
+  pointer-events: none;
 }
 
 @keyframes float {
@@ -2522,22 +2533,52 @@ h6 {
     display: grid;
     grid-template-columns: 1fr;
     gap: 32px;
-    align-items: center;
+    align-items: stretch;
+    position: relative;
+    z-index: 2;
 }
 .hero-form-side {
     min-width: 0;
+    display: flex;
 }
 .hero-form-side .contact-form-wrap {
-    background: transparent;
+    background: #ffffff;
     border-radius: 16px;
-    padding: 32px;
-    box-shadow: none;
+    padding: 28px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3), 0 0 0 1px rgba(255, 255, 255, 0.05);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.hero-form-side .contact-form-wrap h3 {
+    color: #000000 !important;
+    margin: 0 0 6px;
+    font-size: 22px;
+    font-weight: 700;
+}
+.hero-form-side .contact-form-wrap p {
+    color: #6b7280 !important;
+    margin: 0 0 18px;
+    font-size: 14px;
+}
+/* Force the LeadConnector iframe to a usable height inside the hero form card */
+.hero-form-side iframe#inline-IeeqgwBerBHZx0MyAscD {
+    width: 100% !important;
+    min-height: 620px;
+    height: 620px !important;
+    border: none;
+    border-radius: 10px;
+    display: block;
 }
 @media (min-width: 1024px) {
     .hero-grid {
-        grid-template-columns: 1fr 1fr;
-        gap: 48px;
+        grid-template-columns: 1.15fr 1fr;
+        gap: 56px;
     }
+}
+@media (max-width: 767px) {
+    .hero-form-side .contact-form-wrap { padding: 20px; }
+    .hero-form-side iframe#inline-IeeqgwBerBHZx0MyAscD { min-height: 560px; height: 560px !important; }
 }
 
 /* Contact form inside hero sections — force dark text */
@@ -3880,11 +3921,18 @@ h6 {
     100% { box-shadow: 0 8px 24px rgba(22, 163, 74, 0.45), 0 0 0 0 rgba(22, 163, 74, 0); }
 }
 @media (max-width: 768px) {
-    /* Stack get-support pill ABOVE the call FAB so they never overlap */
+    /* Vertical stack on mobile — no overlap:
+       20px: phone FAB (60px tall → ends at 80)
+       96px: WhatsApp FAB (60px tall → ends at 156)
+       172px: Get Support pill                       */
     .get-support-btn {
-        bottom: 95px !important;
+        bottom: 172px !important;
         right: 20px !important;
     }
+}
+/* Desktop: same vertical stack, ensures no overlap on any width */
+@media (min-width: 769px) {
+    .get-support-btn { bottom: 172px !important; right: 30px !important; }
 }
 
 /* Header phone link — ONLY visible inside the open hamburger menu.
