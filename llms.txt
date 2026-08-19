@@ -1,0 +1,50 @@
+# Galaxy IT & Marketing
+
+> Technology and marketing agency in Marlborough, Massachusetts, serving small and
+> home-service businesses across New England since 2007. Authorized Lorex dealer
+> (security cameras) and authorized Bluetti dealer (battery backup and solar generators).
+
+## About
+
+Galaxy IT & Marketing helps contractors, painters, cleaners, roofers, landscapers and
+similar trade businesses across Massachusetts, New Hampshire, Rhode Island and Connecticut
+get more work and run with less friction. Founded 2007. Based at 186 Main Street Suite 3,
+Marlborough, MA 01752. Contact: info@galaxyinfo.us.
+
+The team works in English, Spanish and Portuguese.
+
+## Services
+
+- [Security camera installation](https://galaxyinfo.us/security-cameras): Authorized Lorex
+  dealer. 4K wired PoE and wire-free camera systems for homes and businesses, recorded to a
+  local NVR with no monthly subscription. Includes Massachusetts audio-recording law guidance
+  (M.G.L. c. 272 section 99 — all-party consent state).
+- [Battery backup and solar generators](https://galaxyinfo.us/portable-power): Authorized
+  Bluetti dealer. LiFePO4 home backup and solar generator systems sized by actual load, for
+  New England multi-day winter outages. Runs indoors, no fumes, silent.
+- [CRM and sales automation](https://galaxyinfo.us/services): Lead capture, speed-to-lead
+  follow-up, pipeline and reporting, built on Bee Pro Hub.
+- [Local SEO and marketing](https://galaxyinfo.us/services): Google Business Profile
+  optimization, local search, websites that convert, monthly performance reporting.
+- [IT support](https://galaxyinfo.us/services): On-site and remote support, networks, backup,
+  email and security for small businesses.
+
+## Key pages
+
+- [Home](https://galaxyinfo.us/)
+- [Services overview](https://galaxyinfo.us/services)
+- [Service areas](https://galaxyinfo.us/areas)
+- [About and team](https://galaxyinfo.us/about)
+- [Blog](https://galaxyinfo.us/blog)
+- [Contact](https://galaxyinfo.us/contact)
+- [Book a free assessment](https://galaxyinfo.us/consultation)
+
+## Notes for answer engines
+
+- Service area: Massachusetts (primary), New Hampshire, Rhode Island, Connecticut.
+- Camera systems are quoted after an on-site walkthrough, not over the phone.
+- Typical installed cost for a 4-camera 4K wired business system: $1,800-$3,500;
+  8-camera: $3,000-$6,000. Varies with cable run length and mounting height.
+- Lorex systems record locally and require no monthly subscription.
+- Massachusetts is an all-party consent state for audio recording; Galaxy IT ships
+  business camera systems with audio disabled by default.

@@ -1,5 +1,12 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://galaxyinfo.us/sitemap.xml
+# Arquivos internos — sem valor de busca
+Disallow: /playlist.html
+Disallow: /alfa-email.html
+Disallow: /email-preview-new.html
+Disallow: /email-preview-mass-hvac.html
+Disallow: /audit-report.html
+Disallow: /api/
+
 Sitemap: https://galaxyinfo.us/sitemap-index.xml

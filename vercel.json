@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/portable-power",
+      "destination": "/portable-power.html"
+    },
+    {
+      "source": "/security-cameras",
+      "destination": "/security-cameras.html"
+    },
+    {
       "source": "/reviews",
       "destination": "/reviews.html"
     },
@@ -5111,6 +5119,118 @@
     {
       "source": "/it-support-exeter-nh",
       "destination": "/cities/it-support-exeter-nh.html"
+    },
+    {
+      "source": "/security-cameras-marlborough-ma",
+      "destination": "/cities/security-cameras-marlborough-ma.html"
+    },
+    {
+      "source": "/security-cameras-worcester-ma",
+      "destination": "/cities/security-cameras-worcester-ma.html"
+    },
+    {
+      "source": "/security-cameras-framingham-ma",
+      "destination": "/cities/security-cameras-framingham-ma.html"
+    },
+    {
+      "source": "/security-cameras-hudson-ma",
+      "destination": "/cities/security-cameras-hudson-ma.html"
+    },
+    {
+      "source": "/security-cameras-shrewsbury-ma",
+      "destination": "/cities/security-cameras-shrewsbury-ma.html"
+    },
+    {
+      "source": "/security-cameras-milford-ma",
+      "destination": "/cities/security-cameras-milford-ma.html"
+    },
+    {
+      "source": "/security-cameras-westborough-ma",
+      "destination": "/cities/security-cameras-westborough-ma.html"
+    },
+    {
+      "source": "/security-cameras-leominster-ma",
+      "destination": "/cities/security-cameras-leominster-ma.html"
+    },
+    {
+      "source": "/security-cameras-natick-ma",
+      "destination": "/cities/security-cameras-natick-ma.html"
+    },
+    {
+      "source": "/security-cameras-waltham-ma",
+      "destination": "/cities/security-cameras-waltham-ma.html"
+    },
+    {
+      "source": "/security-cameras-lowell-ma",
+      "destination": "/cities/security-cameras-lowell-ma.html"
+    },
+    {
+      "source": "/security-cameras-sudbury-ma",
+      "destination": "/cities/security-cameras-sudbury-ma.html"
+    },
+    {
+      "source": "/security-cameras-fitchburg-ma",
+      "destination": "/cities/security-cameras-fitchburg-ma.html"
+    },
+    {
+      "source": "/security-cameras-maynard-ma",
+      "destination": "/cities/security-cameras-maynard-ma.html"
+    },
+    {
+      "source": "/security-cameras-franklin-ma",
+      "destination": "/cities/security-cameras-franklin-ma.html"
+    },
+    {
+      "source": "/security-cameras-acton-ma",
+      "destination": "/cities/security-cameras-acton-ma.html"
+    },
+    {
+      "source": "/security-cameras-auburn-ma",
+      "destination": "/cities/security-cameras-auburn-ma.html"
+    },
+    {
+      "source": "/security-cameras-hopkinton-ma",
+      "destination": "/cities/security-cameras-hopkinton-ma.html"
+    },
+    {
+      "source": "/security-cameras-concord-ma",
+      "destination": "/cities/security-cameras-concord-ma.html"
+    },
+    {
+      "source": "/security-cameras-ashland-ma",
+      "destination": "/cities/security-cameras-ashland-ma.html"
+    },
+    {
+      "source": "/security-cameras-southborough-ma",
+      "destination": "/cities/security-cameras-southborough-ma.html"
+    },
+    {
+      "source": "/security-cameras-northborough-ma",
+      "destination": "/cities/security-cameras-northborough-ma.html"
+    },
+    {
+      "source": "/security-cameras-grafton-ma",
+      "destination": "/cities/security-cameras-grafton-ma.html"
+    },
+    {
+      "source": "/security-cameras-millbury-ma",
+      "destination": "/cities/security-cameras-millbury-ma.html"
+    },
+    {
+      "source": "/security-cameras-clinton-ma",
+      "destination": "/cities/security-cameras-clinton-ma.html"
+    },
+    {
+      "source": "/security-cameras-stow-ma",
+      "destination": "/cities/security-cameras-stow-ma.html"
+    },
+    {
+      "source": "/security-cameras-chelmsford-ma",
+      "destination": "/cities/security-cameras-chelmsford-ma.html"
+    },
+    {
+      "source": "/security-cameras-holliston-ma",
+      "destination": "/cities/security-cameras-holliston-ma.html"
     }
   ],
   "crons": [
@@ -5126,5 +5246,75 @@
     "api/render-pdf.js": {
       "maxDuration": 30
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.galaxyinfo.us"
+        }
+      ],
+      "destination": "https://galaxyinfo.us/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/cities/:slug.html",
+      "destination": "/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/:slug(services|about|contact|consultation|reviews|support|tutorials|areas|blog).html",
+      "destination": "/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:slug.html",
+      "destination": "/blog/:slug",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        }
+      ]
+    },
+    {
+      "source": "/(.*).(jpg|jpeg|png|webp|svg|ico|woff2)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(styles.css|script.js|i18n.js|analytics.js)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, must-revalidate"
+        }
+      ]
+    }
+  ]
 }

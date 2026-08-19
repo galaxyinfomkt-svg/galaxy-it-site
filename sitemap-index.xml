@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <sitemap>
-    <loc>https://galaxyinfo.us/sitemap.xml</loc>
-    <lastmod>2026-05-06</lastmod>
-  </sitemap>
+  <sitemap><loc>https://galaxyinfo.us/sitemap-pages.xml</loc><lastmod>2026-08-15</lastmod></sitemap>
+  <sitemap><loc>https://galaxyinfo.us/sitemap-blog.xml</loc><lastmod>2026-08-15</lastmod></sitemap>
+  <sitemap><loc>https://galaxyinfo.us/sitemap-cities.xml</loc><lastmod>2026-08-15</lastmod></sitemap>
 </sitemapindex>

@@ -20,11 +20,10 @@
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <link rel="canonical" href="https://galaxyinfo.us/services">
     <link rel="alternate" hreflang="en" href="https://galaxyinfo.us/services">
-    <link rel="alternate" hreflang="es" href="https://galaxyinfo.us/services">
-    <link rel="alternate" hreflang="pt" href="https://galaxyinfo.us/services">
     <link rel="alternate" hreflang="x-default" href="https://galaxyinfo.us/services">
-    <link rel="icon" type="image/svg+xml"
-        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌌</text></svg>">
+    <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
     <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link rel="preconnect" href="https://flagcdn.com" crossorigin>
     <link rel="dns-prefetch" href="https://elfsightcdn.com">
@@ -69,6 +68,24 @@
   <meta name="ai-purpose" content="Help small business owners in Massachusetts and New England decide if Galaxy IT & Marketing fits their digital marketing needs.">
   <meta name="ai-keywords" content="digital marketing agency Massachusetts, local SEO, Google Business Profile, CRM small business, marketing automation, Bee Pro Hub, GoHighLevel partner, Worcester MA, Marlborough MA, home services marketing, painting contractor marketing, HVAC marketing, siding contractor marketing">
   <script src="/analytics.js" defer></script>
+
+    <style>
+      .dealer-strip { padding: 66px 0; background: #f7f9fc; border-top: 1px solid #e8ecf3; border-bottom: 1px solid #e8ecf3; }
+      .dealer-strip .ds-head { text-align: center; max-width: 62ch; margin: 0 auto 38px; }
+      .dealer-strip .ds-label { display: inline-flex; align-items: center; gap: 8px; font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #2056CE; margin-bottom: 14px; }
+      .dealer-strip h2 { font-size: clamp(1.6rem, 2.8vw, 2.15rem); letter-spacing: -.015em; margin: 0 0 12px; }
+      .dealer-strip .ds-head p { color: #5a6376; font-size: 1.02rem; line-height: 1.65; margin: 0; }
+      .ds-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; max-width: 900px; margin: 0 auto; }
+      .ds-card { background: #fff; border: 1px solid #e3e8f1; border-radius: 14px; padding: 28px 26px; display: flex; flex-direction: column; gap: 14px; }
+      .ds-logo { height: 34px; display: flex; align-items: center; }
+      .ds-logo img { height: 100%; width: auto; display: block; }
+      .ds-card .ds-tag { font-size: .72rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #0d6f5e; background: #e2f2ee; padding: 4px 10px; border-radius: 4px; align-self: flex-start; }
+      .ds-card p { color: #5a6376; font-size: .94rem; line-height: 1.62; margin: 0; }
+      .ds-card a.ds-link { font-size: .92rem; font-weight: 600; color: #2056CE; text-decoration: none; margin-top: auto; }
+      .ds-card a.ds-link:hover { text-decoration: underline; }
+      .ds-fine { text-align: center; font-size: .8rem; color: #8b93a5; margin: 30px auto 0; max-width: 70ch; line-height: 1.6; }
+      .dealer-badge img { height: 18px; width: auto; display: block; }
+    </style>
 </head>
 
 <body>
@@ -87,6 +104,8 @@
                 <div class="nav-links" id="navLinks">
                     <a href="/" data-i18n="nav_home">Home</a>
                     <a href="/services" data-i18n="nav_services">Services</a>
+                    <a href="/security-cameras">Security Cameras</a>
+                    <a href="/portable-power">Backup Power</a>
                     <a href="/about" data-i18n="nav_about">About</a>
                     <a href="/blog" data-i18n="nav_blog">Blog</a>
           <a href="/contact" data-i18n="nav_contact">Contact</a>
@@ -255,6 +274,67 @@
     </section>
 
     <!-- CTA -->
+
+    <section class="service-pillar section-light" id="cameras">
+        <div class="container">
+            <span class="section-label"><i class="fas fa-video"></i> Authorized Lorex Dealer</span>
+            <h2>Security Cameras</h2>
+            <p>4K camera systems designed, installed and supported for homes and businesses across Massachusetts and
+                southern New England. Footage records to a drive in your building — no monthly subscription, and it
+                keeps recording with the internet down. We survey the property first, because cable runs and mounting
+                height are what actually drive the price.</p>
+            <p>Wired PoE systems for anything that matters, wire-free where a cable run is not practical, PTZ for yards
+                and lots, plus doorbells and floodlight cameras. We also take over and repair systems somebody else
+                installed. And we will tell you what Massachusetts law allows on audio, which most installers skip.</p>
+            <a href="/security-cameras" class="btn btn-primary">See camera systems &amp; pricing</a>
+        </div>
+    </section>
+
+    <section class="service-pillar" id="backup-power">
+        <div class="container">
+            <span class="section-label"><i class="fas fa-bolt"></i> Authorized Bluetti Dealer</span>
+            <h2>Battery Backup &amp; Solar</h2>
+            <p>Backup power for New England outages, sized against your real load instead of a sticker number.
+                LiFePO&#8324; battery systems run indoors with no fuel, no exhaust and almost no noise — so they work in
+                a basement, a condo or an office suite where a gas generator cannot.</p>
+            <p>We do a load assessment first: fridge and freezer, furnace blower, internet, medical equipment, lighting
+                — and your camera system, which is exactly what you want still running during an outage. If the honest
+                answer for your load is a standby generator instead, we will say so.</p>
+            <a href="/portable-power" class="btn btn-primary">See backup power options</a>
+        </div>
+    </section>
+
+
+    <section class="dealer-strip" id="dealer">
+      <div class="container">
+        <div class="ds-head">
+          <span class="ds-label"><i class="fas fa-certificate"></i> Authorized Dealer</span>
+          <h2>Authorized dealer for the hardware we install</h2>
+          <p>We buy direct from both manufacturers, register your warranty, and stay reachable for service.</p>
+        </div>
+        <div class="ds-grid">
+          <div class="ds-card">
+            <div class="ds-logo"><img src="/images/brands/lorex-logo.png" alt="Lorex" width="102" height="34" loading="lazy" decoding="async"></div>
+            <span class="ds-tag">Authorized Dealer</span>
+            <p>Security cameras and NVR systems for homes and businesses. Buying through an authorized dealer means the
+              warranty is registered in your name, we can source replacement parts, and there is somebody local to call
+              when a drive fails three years in.</p>
+            <a class="ds-link" href="/security-cameras">Security camera installation &rarr;</a>
+          </div>
+          <div class="ds-card">
+            <div class="ds-logo"><img src="/images/brands/bluetti-logo.png" alt="Bluetti" width="50" height="34" loading="lazy" decoding="async"></div>
+            <span class="ds-tag">Authorized Dealer</span>
+            <p>Battery backup and solar generators sized against your real measured load, not a guess. LiFePO&#8324;
+              systems that run indoors with no fuel and no fumes — and keep the cameras recording through a
+              nor'easter.</p>
+            <a class="ds-link" href="/portable-power">Battery backup &amp; solar &rarr;</a>
+          </div>
+        </div>
+        <p class="ds-fine">Lorex and Bluetti are trademarks of their respective owners. Galaxy IT &amp; Marketing is an
+          authorized dealer for both; product names, images and specifications belong to the manufacturers.</p>
+      </div>
+    </section>
+
     <section class="cta-section">
         <div class="container fade-up">
             <h2 data-i18n="svc_cta_h2">Not Sure Which Service You Need?</h2>
@@ -352,7 +432,7 @@
                         <div class="logo-text">Galaxy <span>IT</span></div>
                     </a>
                     <p data-i18n="footer_tagline">Technology that solves. Marketing that converts. Your trusted IT and marketing partner in New
-                        England since 2006.</p>
+                        England since 2007.</p>
                     <div class="footer-social">
                         <a href="https://www.facebook.com/galaxymkt.us" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
                         <a href="https://www.instagram.com/galaxy.mkt" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
@@ -361,6 +441,8 @@
                 </div>
                 <div class="footer-col">
                     <h4 data-i18n="footer_services">Services</h4>
+                    <a href="/security-cameras">Security Cameras</a>
+                    <a href="/portable-power">Backup Power</a>
                     <a href="/services#automation" data-i18n="services_card1_h3">Automation & Growth</a>
                     <a href="/services#marketing" data-i18n="services_card2_h3">Strategic Marketing</a>
                     <a href="/services#tech" data-i18n="services_card3_h3">Tech & Support</a>
