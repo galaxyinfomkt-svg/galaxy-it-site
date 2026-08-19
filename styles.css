@@ -4104,3 +4104,10 @@ h6 {
   .core-services-section .grid-3 { grid-template-columns: 1fr; }
   .core-svc-card { min-height: 200px; }
 }
+
+/* Security Cameras + Bluetti Power sections — 2-col responsive */
+@media (min-width: 900px) {
+  .sec-cam-grid { grid-template-columns: 1.1fr 1fr !important; gap: 56px !important; }
+  .bluetti-grid { grid-template-columns: 1fr 1.1fr !important; gap: 56px !important; }
+}
+.security-section img, .bluetti-section img { max-width: 100%; }
