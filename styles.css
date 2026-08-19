@@ -4096,3 +4096,11 @@ h6 {
   .ba-card { grid-template-columns: 1fr; min-height: auto; }
   .ba-number { font-size: 36px; }
 }
+
+/* Core Services (3 category cards mimicking brand mockup) */
+.core-svc-card { min-height: 240px; }
+.core-svc-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.25); }
+@media (max-width: 767px) {
+  .core-services-section .grid-3 { grid-template-columns: 1fr; }
+  .core-svc-card { min-height: 200px; }
+}

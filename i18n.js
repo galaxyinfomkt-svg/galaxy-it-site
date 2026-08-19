@@ -729,6 +729,16 @@ const translations = {
         cat_it: "IT Support",
         // Support
         sup_assist_name: "Galaxy Assist",
+        // Core services (brand-mockup 3-column section)
+        core_svc_label: "Our Core Services",
+        core_svc_h2: "Everything your business needs — in one place",
+        core_svc_marketing_h3: "IT & Marketing",
+        core_svc_marketing_p: "CRM setup, local SEO, Google Business Profile, automation and websites that convert. Full stack for lead generation.",
+        core_svc_itsup_h3: "IT Support",
+        core_svc_itsup_p: "Same-day support for Wi-Fi, email, Microsoft 365, backups, PCs, printers and everything else that breaks in the office.",
+        core_svc_cam_h3: "Security Cameras",
+        core_svc_cam_p: "Professional Lorex-authorized installation, 24/7 remote monitoring, indoor + outdoor 4K cameras and cloud backup.",
+        core_svc_partners_label: "Authorized Partners",
     },
 
     es: {
@@ -1455,6 +1465,16 @@ const translations = {
         cat_it: "Soporte IT",
         // Support (ES)
         sup_assist_name: "Galaxy Assist",
+        // Core services (ES)
+        core_svc_label: "Nuestros Servicios Principales",
+        core_svc_h2: "Todo lo que tu negocio necesita — en un solo lugar",
+        core_svc_marketing_h3: "IT y Marketing",
+        core_svc_marketing_p: "Configuración de CRM, SEO local, Google Business Profile, automatización y sitios que convierten. Stack completo para generación de leads.",
+        core_svc_itsup_h3: "Soporte IT",
+        core_svc_itsup_p: "Soporte el mismo día para Wi-Fi, email, Microsoft 365, backups, PCs, impresoras y todo lo demás que se rompe en la oficina.",
+        core_svc_cam_h3: "Cámaras de Seguridad",
+        core_svc_cam_p: "Instalación profesional autorizada Lorex, monitoreo remoto 24/7, cámaras 4K interiores y exteriores y backup en la nube.",
+        core_svc_partners_label: "Socios Autorizados",
     },
 
     pt: {
