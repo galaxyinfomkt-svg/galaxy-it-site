@@ -443,19 +443,32 @@ h6 {
 .top-email-strip a:hover { opacity: 0.85; text-decoration: underline; }
 .top-email-strip i { font-size: 12px; }
 .top-email-strip .tes-sep { opacity: 0.55; font-weight: 400; }
-@media (max-width: 480px) {
-  .top-email-strip { font-size: 12px; padding: 7px 10px; gap: 10px; }
-  .top-email-strip .tes-sep { display: none; }
+/* Strip content must NEVER wrap or break mid-word — override any global rules */
+.top-email-strip,
+.top-email-strip * {
+  white-space: nowrap !important;
+  overflow-wrap: normal !important;
+  word-break: keep-all !important;
 }
-body { padding-top: 38px; }
-@media (max-width: 480px) { body { padding-top: 62px; } }
+@media (max-width: 480px) {
+  .top-email-strip { font-size: 11px; padding: 6px 8px; gap: 8px; }
+  .top-email-strip .tes-sep { display: none; }
+  .top-email-strip i { font-size: 10px; }
+}
+@media (max-width: 360px) {
+  .top-email-strip { font-size: 10px; gap: 6px; padding: 6px 6px; }
+  .top-email-strip a:last-child { display: none; } /* hide phone on ultra-narrow, keep email */
+}
+body { padding-top: 34px; }
+@media (max-width: 767px) { body { padding-top: 30px; } }
+@media (max-width: 480px) { body { padding-top: 28px; } }
 
 /* ============================================
    HEADER & NAVIGATION
    ============================================ */
 .header {
   position: fixed;
-  top: 38px;
+  top: 34px;
   left: 0;
   width: 100%;
   z-index: 1000;
@@ -463,7 +476,8 @@ body { padding-top: 38px; }
   transition: all var(--transition-base);
   background: transparent;
 }
-@media (max-width: 480px) { .header { top: 62px; } }
+@media (max-width: 767px) { .header { top: 30px; } }
+@media (max-width: 480px) { .header { top: 28px; } }
 
 .header.scrolled {
   background: rgba(13, 27, 42, 0.97);
@@ -4164,18 +4178,20 @@ body { padding-top: 38px; }
 @media (max-width: 1023px) {
   html, body { max-width: 100%; overflow-x: hidden; }
   img, video, iframe { max-width: 100%; height: auto; }
-  /* Break long unbreakable strings (URLs, IDs) instead of pushing viewport width */
-  p, li, a, h1, h2, h3, h4, h5, h6, span { overflow-wrap: anywhere; word-break: normal; }
+  /* Break long unbreakable strings only in body text (not header / strip / nav) */
+  section p, section li, .card p, .card li, .footer p, .footer li {
+    overflow-wrap: anywhere;
+  }
   /* Rein in any accidental huge inline widths */
   .container { padding-left: 16px; padding-right: 16px; }
 }
 
 /* Language switcher — sat ON TOP of the new email strip. Push it below it. */
 @media (max-width: 1023px) {
-  .lang-switcher { top: 50px !important; right: 66px !important; }
+  .lang-switcher { top: 46px !important; right: 66px !important; }
 }
 @media (max-width: 480px) {
-  .lang-switcher { top: 74px !important; right: 52px !important; gap: 4px !important; }
+  .lang-switcher { top: 42px !important; right: 52px !important; gap: 4px !important; }
 }
 
 /* Hamburger toggle sits inside header (position: static). It flows below the
