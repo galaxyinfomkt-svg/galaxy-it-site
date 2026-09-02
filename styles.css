@@ -4186,12 +4186,59 @@ body { padding-top: 34px; }
   .container { padding-left: 16px; padding-right: 16px; }
 }
 
-/* Language switcher — sat ON TOP of the new email strip. Push it below it. */
+/* Language switcher — dock INSIDE the top email strip on mobile.
+   Previously it was floating over the header at top: 20-46px, which caused
+   overlap with the logo/hamburger and looked broken while scrolling. Inside
+   the strip it sits in a stable, always-visible spot. */
 @media (max-width: 1023px) {
-  .lang-switcher { top: 46px !important; right: 66px !important; }
+  .lang-switcher {
+    position: fixed !important;
+    top: 2px !important;
+    right: 8px !important;
+    left: auto !important;
+    z-index: 1101 !important;  /* above strip (1100), above header (1000) */
+    gap: 4px !important;
+    margin: 0 !important;
+    background: transparent !important;
+    padding: 0 !important;
+  }
+  .lang-switcher .lang-btn {
+    width: 26px !important;
+    height: 20px !important;
+    border-radius: 3px !important;
+    border: 1px solid rgba(255,255,255,0.35) !important;
+    background: rgba(255,255,255,0.08) !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+  .lang-switcher .lang-btn img {
+    width: 22px !important;
+    height: 16px !important;
+    display: block !important;
+    border-radius: 2px !important;
+  }
+  .lang-switcher .lang-btn.active {
+    background: rgba(255,255,255,0.28) !important;
+    border-color: #ffffff !important;
+    box-shadow: 0 0 0 1px rgba(255,255,255,0.35) !important;
+  }
+  /* Kill the scrolled-header override that shoved lang-switcher to top: 12 */
+  .header.scrolled ~ .lang-switcher,
+  .header.scrolled .lang-switcher { top: 2px !important; }
+  /* Reserve space in strip so email/phone text doesn't hide under flags */
+  .top-email-strip { padding-right: 108px !important; }
 }
 @media (max-width: 480px) {
-  .lang-switcher { top: 42px !important; right: 52px !important; gap: 4px !important; }
+  .lang-switcher { top: 3px !important; right: 6px !important; gap: 3px !important; }
+  .lang-switcher .lang-btn { width: 22px !important; height: 16px !important; }
+  .lang-switcher .lang-btn img { width: 18px !important; height: 12px !important; }
+  .top-email-strip { padding-right: 88px !important; }
+}
+@media (max-width: 360px) {
+  .top-email-strip { padding-right: 82px !important; }
 }
 
 /* Hamburger toggle sits inside header (position: static). It flows below the
