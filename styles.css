@@ -4154,3 +4154,101 @@ body { padding-top: 38px; }
   .bluetti-grid { grid-template-columns: 1fr 1.1fr !important; gap: 56px !important; }
 }
 .security-section img, .bluetti-section img { max-width: 100%; }
+
+/* ============================================
+   MOBILE POLISH PASS (fixes reported layout issues)
+   Applies to tablets and phones — never affects ≥1024px desktop.
+   ============================================ */
+
+/* Global mobile guard: no accidental horizontal scroll on any page */
+@media (max-width: 1023px) {
+  html, body { max-width: 100%; overflow-x: hidden; }
+  img, video, iframe { max-width: 100%; height: auto; }
+  /* Break long unbreakable strings (URLs, IDs) instead of pushing viewport width */
+  p, li, a, h1, h2, h3, h4, h5, h6, span { overflow-wrap: anywhere; word-break: normal; }
+  /* Rein in any accidental huge inline widths */
+  .container { padding-left: 16px; padding-right: 16px; }
+}
+
+/* Language switcher — sat ON TOP of the new email strip. Push it below it. */
+@media (max-width: 1023px) {
+  .lang-switcher { top: 50px !important; right: 66px !important; }
+}
+@media (max-width: 480px) {
+  .lang-switcher { top: 74px !important; right: 52px !important; gap: 4px !important; }
+}
+
+/* Hamburger toggle sits inside header (position: static). It flows below the
+   strip automatically because .header has top: 38px/62px. No fix needed there. */
+
+/* Header polish on mobile — tighter padding so total top-bar height stays sane */
+@media (max-width: 767px) {
+  .header { padding: 10px 0 !important; }
+  .header .container { gap: 12px !important; }
+  .logo-text { font-size: 18px !important; }
+  .logo-icon img { width: 34px !important; height: 34px !important; }
+}
+
+/* Hero — recover space eaten by the top email strip + header stack */
+@media (max-width: 767px) {
+  .hero { padding: 100px 0 40px !important; min-height: auto !important; }
+  .hero h1 { font-size: 2rem !important; line-height: 1.15 !important; }
+  .hero-subtitle { font-size: 0.95rem !important; }
+  .hero-buttons .btn { width: 100% !important; justify-content: center !important; }
+  .hero-buttons { flex-direction: column !important; gap: 10px !important; }
+  .hero-stats { grid-template-columns: repeat(2, 1fr) !important; gap: 14px !important; }
+  .hero-trust { flex-wrap: wrap !important; gap: 10px !important; }
+  .hero-form-side iframe#inline-IeeqgwBerBHZx0MyAscD {
+    min-height: 620px !important; height: 620px !important;
+  }
+}
+@media (max-width: 480px) {
+  .hero { padding: 80px 0 32px !important; }
+  .hero h1 { font-size: 1.6rem !important; }
+  .hero-badge { font-size: 11px !important; padding: 6px 12px !important; }
+}
+
+/* Security Cameras + Bluetti — inline h2 was locked at 34px, overflowing narrow phones */
+@media (max-width: 767px) {
+  .security-section h2, .bluetti-section h2 { font-size: 24px !important; line-height: 1.2 !important; }
+  .security-section p, .bluetti-section p { font-size: 15px !important; }
+  .security-section, .bluetti-section { padding: 56px 0 !important; }
+  /* The inline 1fr 1fr feature list becomes unreadable — force single column */
+  .sec-cam-copy ul { grid-template-columns: 1fr !important; }
+  .bluetti-photo { padding: 24px !important; }
+  .bluetti-photo img { max-width: 220px !important; }
+  /* CTAs full-width on mobile */
+  .sec-cam-copy .btn, .bluetti-copy .btn { width: 100% !important; justify-content: center !important; }
+}
+
+/* Section headers, cards, footer polish */
+@media (max-width: 767px) {
+  .section { padding: 48px 0 !important; }
+  .section-header h2 { font-size: 1.55rem !important; line-height: 1.2 !important; }
+  .section-header p { font-size: 0.95rem !important; }
+  .card { padding: 24px 18px !important; }
+  .card h3 { font-size: 1.05rem !important; }
+  .card p { font-size: 0.92rem !important; }
+  .footer-grid { grid-template-columns: 1fr !important; gap: 32px !important; }
+  .cta-section h2 { font-size: 1.5rem !important; }
+}
+
+/* Sticky FABs — keep them clear of iOS safe-area and each other */
+@media (max-width: 767px) {
+  .sticky-call-mobile { bottom: calc(20px + env(safe-area-inset-bottom, 0px)) !important; }
+  .sticky-wa-mobile { bottom: calc(96px + env(safe-area-inset-bottom, 0px)) !important; }
+  .get-support-btn { bottom: calc(172px + env(safe-area-inset-bottom, 0px)) !important; }
+  .whatsapp-widget { display: none !important; } /* redundant vs sticky-wa-mobile */
+}
+
+/* Any wide table becomes horizontally scrollable inside its own box */
+@media (max-width: 767px) {
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+}
+
+/* Fix mobile menu overlay clearance for top strip so close button not clipped */
+@media (max-width: 1199px) {
+  .nav-links {
+    padding-top: 100px !important; /* was 80px; makes room for strip + header */
+  }
+}
