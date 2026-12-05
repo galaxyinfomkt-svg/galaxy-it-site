@@ -113,14 +113,19 @@ document.addEventListener('DOMContentLoaded', () => {
       const eased = 1 - Math.pow(1 - progress, 3); // ease-out cubic
       const current = Math.round(eased * target);
 
-      // Detect suffix (+ or %)
-      const label = el.closest('.stat-item')?.querySelector('.stat-label')?.textContent || '';
-      if (label.includes('%')) {
-        el.textContent = current + '%';
-      } else if (label.includes('+')) {
-        el.textContent = current + '+';
+      // Suffix: explicit data-suffix wins; otherwise detect from the label text
+      const explicitSuffix = el.getAttribute('data-suffix');
+      if (explicitSuffix !== null) {
+        el.textContent = current + explicitSuffix;
       } else {
-        el.textContent = current + '+';
+        const label = el.closest('.stat-item')?.querySelector('.stat-label')?.textContent || '';
+        if (label.includes('%')) {
+          el.textContent = current + '%';
+        } else if (label.includes('+')) {
+          el.textContent = current + '+';
+        } else {
+          el.textContent = current + '+';
+        }
       }
 
       if (progress < 1) {
