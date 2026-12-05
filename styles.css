@@ -1118,6 +1118,15 @@ body { padding-top: 34px; }
     z-index: 1;
     border-radius: 2px;
   }
+
+  .process-steps-galaxy-os {
+    max-width: 1100px;
+    row-gap: 50px;
+  }
+
+  .process-steps-galaxy-os::before {
+    display: none;
+  }
 }
 
 /* ============================================
