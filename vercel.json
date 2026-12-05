@@ -93,6 +93,14 @@
       "destination": "/consultation.html"
     },
     {
+      "source": "/construtoras-brasileiras",
+      "destination": "/construtoras-brasileiras.html"
+    },
+    {
+      "source": "/bee-pro-hub",
+      "destination": "/bee-pro-hub.html"
+    },
+    {
       "source": "/areas",
       "destination": "/areas.html"
     },
