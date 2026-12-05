@@ -111,8 +111,8 @@ const translations = {
         testimonial3_text: "From security cameras to social media, Galaxy handles all our tech and marketing. It's like having a full IT department at a fraction of the cost.",
 
         // Process
-        process_label: "The Galaxy OS™ Method",
-        process_h2: "Galaxy OS™: One System, 6 Steps, Every Time.",
+        process_label: "The Galaxy Leads OS™ Method",
+        process_h2: "Galaxy Leads OS™: One System, 6 Steps, Every Time.",
         process_subtitle: "The same 6 steps in your audit, your proposal, and your results report — no surprises, no second system.",
         process_step1_h3: "Diagnosis",
         process_step1_p: "A 7-point audit of your Google ranking, Maps, AI search, website, reviews, phone response and follow-up.",
@@ -126,7 +126,7 @@ const translations = {
         process_step5_p: "Pipeline, estimates, invoices and automatic follow-up — all inside the Bee Pro Hub.",
         process_step6_h3: "Reputation & Reporting",
         process_step6_p: "Reviews collected on autopilot, plus the 6 numbers that matter on your business — every month.",
-        process_cta: "Start Your Free Galaxy OS™ Diagnosis",
+        process_cta: "Start Your Free Galaxy Leads OS™ Diagnosis",
 
         // CTA
         cta_h2: "Ready to Grow Your Business?",
@@ -877,8 +877,8 @@ const translations = {
         testimonial3_text: "Desde cámaras de seguridad hasta redes sociales, Galaxy maneja toda nuestra tecnología y marketing. Es como tener un departamento de IT a una fracción del costo.",
 
         // Process
-        process_label: "El Método Galaxy OS™",
-        process_h2: "Galaxy OS™: Un Sistema, 6 Pasos, Siempre.",
+        process_label: "El Método Galaxy Leads OS™",
+        process_h2: "Galaxy Leads OS™: Un Sistema, 6 Pasos, Siempre.",
         process_subtitle: "Los mismos 6 pasos en tu auditoría, tu propuesta y tu reporte de resultados — sin sorpresas, sin un segundo sistema.",
         process_step1_h3: "Diagnóstico",
         process_step1_p: "Una auditoría de 7 puntos de tu posición en Google, Maps, búsqueda por IA, sitio web, reseñas, atención telefónica y seguimiento.",
@@ -892,7 +892,7 @@ const translations = {
         process_step5_p: "Pipeline, estimados, facturas y seguimiento automático — todo dentro del Bee Pro Hub.",
         process_step6_h3: "Reputación y Reportes",
         process_step6_p: "Reseñas en automático, más los 6 números que importan de tu negocio — cada mes.",
-        process_cta: "Comienza Tu Diagnóstico Gratis de Galaxy OS™",
+        process_cta: "Comienza Tu Diagnóstico Gratis de Galaxy Leads OS™",
 
         // CTA
         cta_h2: "¿Listo para Hacer Crecer Tu Negocio?",
@@ -1644,8 +1644,8 @@ const translations = {
         testimonial3_text: "De câmeras de segurança a mídias sociais, a Galaxy cuida de toda nossa tecnologia e marketing. É como ter um departamento de TI por uma fração do custo.",
 
         // Process
-        process_label: "O Método Galaxy OS™",
-        process_h2: "Galaxy OS™: Um Sistema, 6 Etapas, Sempre.",
+        process_label: "O Método Galaxy Leads OS™",
+        process_h2: "Galaxy Leads OS™: Um Sistema, 6 Etapas, Sempre.",
         process_subtitle: "As mesmas 6 etapas na sua auditoria, na sua proposta e no seu relatório de resultados — sem surpresas, sem um segundo sistema.",
         process_step1_h3: "Diagnóstico",
         process_step1_p: "Auditoria de 7 pontos: Google, Maps, IA, site, reviews, atendimento e follow-up.",
