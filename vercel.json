@@ -101,6 +101,46 @@
       "destination": "/bee-pro-hub.html"
     },
     {
+      "source": "/missed-call-text-back",
+      "destination": "/missed-call-text-back.html"
+    },
+    {
+      "source": "/ai-receptionist-for-contractors",
+      "destination": "/ai-receptionist-for-contractors.html"
+    },
+    {
+      "source": "/google-business-profile-management",
+      "destination": "/google-business-profile-management.html"
+    },
+    {
+      "source": "/review-automation",
+      "destination": "/review-automation.html"
+    },
+    {
+      "source": "/contractor-crm",
+      "destination": "/contractor-crm.html"
+    },
+    {
+      "source": "/lead-system-for-painters",
+      "destination": "/lead-system-for-painters.html"
+    },
+    {
+      "source": "/lead-system-for-siding-and-roofing",
+      "destination": "/lead-system-for-siding-and-roofing.html"
+    },
+    {
+      "source": "/lead-system-for-remodelers",
+      "destination": "/lead-system-for-remodelers.html"
+    },
+    {
+      "source": "/lead-system-for-masonry-and-landscaping",
+      "destination": "/lead-system-for-masonry-and-landscaping.html"
+    },
+    {
+      "source": "/lead-system-for-cleaning-companies",
+      "destination": "/lead-system-for-cleaning-companies.html"
+    },
+    {
       "source": "/areas",
       "destination": "/areas.html"
     },
